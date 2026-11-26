@@ -1,0 +1,15 @@
+<div class="row">
+  @for (movie of movies(); track movie.id) {
+    <div class="col-md-3 mb-4">
+      <div class="card h-100">
+        @if (getPoster(movie.poster_path)) {
+          <img [src]="getPoster(movie.poster_path)" class="card-img-top" [alt]="movie.title" />
+        }
+        <div class="card-body">
+          <h5 class="card-title">{{ movie.title }}</h5>
+          <p class="card-text">{{ movie.overview }}</p>
+        </div>
+      </div>
+    </div>
+  }
+</div>
