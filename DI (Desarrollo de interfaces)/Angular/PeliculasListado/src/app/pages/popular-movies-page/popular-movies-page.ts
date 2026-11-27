@@ -1,9 +1,10 @@
 import { Component, inject, OnInit, signal } from '@angular/core';
 import { MoviesService } from '../../service/movies-service';
 import { PopularMoviesResponse } from '../../interface/movie.interface';
+import { GraficaComponent } from '../grafica-component/grafica-component';
 
 @Component({
-  imports: [],
+  imports: [GraficaComponent],
   selector: 'app-popular-movies-page',
   styleUrl: './popular-movies-page.css',
   templateUrl: './popular-movies-page.html',
